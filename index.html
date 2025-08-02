@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm an aspiring web developer currently doing an internship at ApexPlanet. I love building clean and functional websites using HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>✅ Task 1 – Simple Webpage (HTML, CSS, JS)</li>
+      <li>✅ Task 2 – Form & To-Do App</li>
+      <li>✅ Task 3 – Responsive Quiz</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+      <p id="formMsg"></p>
+    </form>
+  </section>
+
+  <section id="notes">
+    <h2>My Notes</h2>
+    <input type="text" id="noteInput" placeholder="Write a note..." />
+    <button onclick="addNote()">Add</button>
+    <ul id="noteList"></ul>
+  </section>
+
+  <footer>
+    <p>© 2025 My Portfolio | ApexPlanet Internship</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
